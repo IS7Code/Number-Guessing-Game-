@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../../Version 1/NumberGuessingGame-V1/NumberGuessingGame-V1.vcxproj" Id="ce570107-4900-4f77-964f-9f03eaa3915d" />
+  <Project Path="../../Version 2/NumberGuessingGame-V2/NumberGuessingGame-V2.vcxproj" Id="a30b49ef-159a-4f77-a3e2-f665e121f680" />
+  <Project Path="../../Version 3/NumberGuessingGame-V3/NumberGuessingGame-V3.vcxproj" Id="e6533f2c-40bf-42f5-adfe-5a0a9a778a9e" />
+  <Project Path="NumberGuessingGame-V0.vcxproj" Id="42a54817-651f-4ad9-9df4-4aeb21ffda13" />
+</Solution>
